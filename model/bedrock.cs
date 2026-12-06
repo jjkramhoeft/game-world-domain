@@ -1,11 +1,12 @@
 namespace JJK.GW.Model;
 
-public sealed record BedrockType(Bedrock Bedrock, string Name, PerElevationType<int> Weights)
+public sealed record Bedrock(
+    string Id, 
+    string Name, 
+    PerElevationType<int> Weights,
+    string Description,
+    string Lore)
 {
-    public string Description { get; init; } = DefaultTexts.Missing;
-
-    public string Lore { get; init; } = DefaultTexts.Missing;
-
     public static IReadOnlyList<BedrockType> All { get; } =
     [
         Shield,
@@ -19,13 +20,40 @@ public sealed record BedrockType(Bedrock Bedrock, string Name, PerElevationType<
         Alluvium,
     ];
 
-    public static BedrockType Shield => new(Bedrock.Shield, "Crystalline shield", new(20, 20, 20, 10)) { Description = "Mostly under flat land, lowland and hills. Gives granite, banded iron, lode gold in the hills, diamonds and kaolin.", Lore = "The oldest rock, the floor of the world. Dwarves say it was laid down before the Dawn and that nothing has happened to it since, which is why they trust it." };
-    public static BedrockType FoldBelt => new(Bedrock.FoldBelt, "Fold belt", new(0, 5, 30, 40)) { Description = "Mostly under hills and mountains. Gives slate, marble, silver, lode gold, garnet and emerald.", Lore = "The earth here was pushed up like a rucked carpet, and seashells lie on the peaks. The priests say it was a flood, and the Dwarves say it was a quarrel." };
-    public static BedrockType Granite => new(Bedrock.Granite, "Granite intrusion", new(0, 3, 15, 20)) { Description = "Mostly under hills and mountains. Gives granite, tin lodes, skarn iron, topaz and beryl, and kaolin.", Lore = "Rock that rose molten and cooled in the dark. The Dwarves cut their oldest holds in it and say the fire left its wealth along the edges." };
-    public static BedrockType Volcanic => new(Bedrock.Volcanic, "Volcanic arc", new(0, 2, 10, 30)) { Description = "Mostly under mountains. Gives basalt, obsidian, pumice, porphyry copper, gold, rock crystal, alum, sulphur and quicksilver.", Lore = "Young rock that is not yet finished. The ground steams and shakes, and those who mine it grow rich quickly and do not build in stone." };
-    public static BedrockType Basalt => new(Bedrock.Basalt, "Flood basalt", new(10, 10, 15, 5)) { Description = "Mostly under flat land, lowland and hills. Gives basalt, native copper, agate and black sands.", Lore = "Black rock that once ran like water over the whole land, layer on layer. The steps of it climb the horizon, and the soil on top is dark and deep." };
-    public static BedrockType Ophiolite => new(Bedrock.Ophiolite, "Ophiolite", new(0, 2, 10, 15)) { Description = "Mostly under hills and mountains. Gives soapstone, massive-sulfide copper and jade.", Lore = "Green rock from the floor of a vanished sea, pushed up among the mountains. Little grows on it, and what does grows nowhere else." };
-    public static BedrockType Carbonate => new(Bedrock.Carbonate, "Carbonate platform", new(15, 30, 30, 15)) { Description = "Mostly under lowland and hills. Gives limestone, chalk, flint, lead and zinc, skarn iron and cave saltpetre.", Lore = "Rock built of shells, which water hollows out. The rivers go underground, the hills are full of caves, and every cave has its tale of what was put there." };
-    public static BedrockType Clastic => new(Bedrock.Clastic, "Clastic basin", new(40, 40, 20, 5)) { Description = "Mostly under flat land and lowland. Gives sandstone, coal, lignite, red-bed copper, rock salt, amber, gypsum and alum shale.", Lore = "Sand and mud laid down by old rivers and turned to stone, with the forests of another age pressed black between the beds. The bones of dragons weather out of it." };
-    public static BedrockType Alluvium => new(Bedrock.Alluvium, "Unconsolidated cover", new(60, 40, 0, 0)) { Description = "Mostly under flat land and lowland. Gives field stone and clay only.", Lore = "No rock at all, the Dwarves say: only what the rivers and the ice left lying. The farmers call it the best land there is and do not ask what is under it." };
+    public static BedrockType Shield => new(
+        "shield", "Crystalline shield", new(20, 20, 20, 10), 
+        "Mostly under flat land, lowland and hills. Gives granite, banded iron, lode gold in the hills, diamonds and kaolin.", 
+        "The oldest rock, the floor of the world. Dwarves say it was laid down before the Dawn and that nothing has happened to it since, which is why they trust it." );
+    public static BedrockType FoldBelt => new(
+        "foldBelt", "Fold belt", new(0, 5, 30, 40), 
+        "Mostly under hills and mountains. Gives slate, marble, silver, lode gold, garnet and emerald.", 
+        "The earth here was pushed up like a rucked carpet, and seashells lie on the peaks. The priests say it was a flood, and the Dwarves say it was a quarrel." );
+    public static BedrockType Granite => new(
+        "granite", "Granite intrusion", new(0, 3, 15, 20), 
+        "Mostly under hills and mountains. Gives granite, tin lodes, skarn iron, topaz and beryl, and kaolin.", 
+        "Rock that rose molten and cooled in the dark. The Dwarves cut their oldest holds in it and say the fire left its wealth along the edges." );
+    public static BedrockType Volcanic => new(
+        "volcanic", "Volcanic arc", new(0, 2, 10, 30), 
+        "Mostly under mountains. Gives basalt, obsidian, pumice, porphyry copper, gold, rock crystal, alum, sulphur and quicksilver.", 
+        "Young rock that is not yet finished. The ground steams and shakes, and those who mine it grow rich quickly and do not build in stone." );
+    public static BedrockType Basalt => new(
+        "basalt", "Flood basalt", new(10, 10, 15, 5), 
+        "Mostly under flat land, lowland and hills. Gives basalt, native copper, agate and black sands.", 
+        "Black rock that once ran like water over the whole land, layer on layer. The steps of it climb the horizon, and the soil on top is dark and deep." );
+    public static BedrockType Ophiolite => new(
+        "ophiolite", "Ophiolite", new(0, 2, 10, 15), 
+        "Mostly under hills and mountains. Gives soapstone, massive-sulfide copper and jade.", 
+        "Green rock from the floor of a vanished sea, pushed up among the mountains. Little grows on it, and what does grows nowhere else." );
+    public static BedrockType Carbonate => new(
+        "carbonate", "Carbonate platform", new(15, 30, 30, 15), 
+        "Mostly under lowland and hills. Gives limestone, chalk, flint, lead and zinc, skarn iron and cave saltpetre.", 
+        "Rock built of shells, which water hollows out. The rivers go underground, the hills are full of caves, and every cave has its tale of what was put there." );
+    public static BedrockType Clastic => new(
+        "clastic", "Clastic basin", new(40, 40, 20, 5), 
+        "Mostly under flat land and lowland. Gives sandstone, coal, lignite, red-bed copper, rock salt, amber, gypsum and alum shale.", 
+        "Sand and mud laid down by old rivers and turned to stone, with the forests of another age pressed black between the beds. The bones of dragons weather out of it." );
+    public static BedrockType Alluvium => new(
+        "alluvium", "Unconsolidated cover", new(60, 40, 0, 0), 
+        "Mostly under flat land and lowland. Gives field stone and clay only.", 
+        "No rock at all, the Dwarves say: only what the rivers and the ice left lying. The farmers call it the best land there is and do not ask what is under it." );
 }

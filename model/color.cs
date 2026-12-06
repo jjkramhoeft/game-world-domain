@@ -7,30 +7,14 @@ public sealed record Color(
 {
     public static IReadOnlyList<Color> All { get; } =
     [
-        White,
-        Cream,
-        Silver,
-        Grey,
-        Black,
-        Tan,
-        Brown,
-        Russet,
-        Ochre,
-        Gold,
-        Yellow,
-        Saffron,
-        Orange,
-        Red,
-        Crimson,
-        Rose,
-        Purple,
-        Indigo,
-        Blue,
-        SkyBlue,
-        Teal,
-        Green,
-        ForestGreen,
-        Olive,
+        White,  Cream,       Silver,
+        Grey,   Black,       Tan,
+        Brown,  Russet,      Ochre,
+        Gold,   Yellow,      Saffron,
+        Orange, Red,         Crimson,
+        Rose,   Purple,      Indigo,
+        Blue,   SkyBlue,     Teal,
+        Green,  ForestGreen, Olive,
     ];
 
     public static Color White => new("white", "White", "#F2F0E6");

@@ -1,14 +1,5 @@
 namespace JJK.GW.Model;
 
-public enum ElevationType
-{
-    Ocean,
-    FlatLand,
-    Lowland,
-    Hills,
-    Mountains,
-}
-
 public enum Biome
 {
     IceAndSnow,
