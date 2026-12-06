@@ -1,11 +1,11 @@
 namespace JJK.GW.Model;
 
-public sealed record Colour(
+public sealed record Color(
     string Id,
     string Name,
     string Hex)
 {
-    public static IReadOnlyList<Colour> All { get; } =
+    public static IReadOnlyList<Color> All { get; } =
     [
         White,
         Cream,
