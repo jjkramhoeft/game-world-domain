@@ -12,10 +12,10 @@ public sealed record PerElevationType<T>(
 {
     public T this[Elevation elevation] => elevation.Id switch
     {
-        "flatLand" => FlatLand,
-        "lowland" => Lowland,
-        "hills" => Hills,
-        "mountains" => Mountains,
+        Elevation.Ids.FlatLand => FlatLand,
+        Elevation.Ids.Lowland => Lowland,
+        Elevation.Ids.Hills => Hills,
+        Elevation.Ids.Mountains => Mountains,
         _ => throw new ArgumentOutOfRangeException(nameof(elevation), elevation.Id, "Only land elevations carry a value."),
     };
 }
@@ -30,12 +30,12 @@ public sealed record PerFactionType<T>(
 {
     public T this[FactionType type] => type.Id switch
     {
-        "family" => Family,
-        "race" => Race,
-        "vocation" => Vocation,
-        "belief" => Belief,
-        "magic" => Magic,
-        "place" => Place,
+        FactionType.Ids.Family => Family,
+        FactionType.Ids.Race => Race,
+        FactionType.Ids.Vocation => Vocation,
+        FactionType.Ids.Belief => Belief,
+        FactionType.Ids.Magic => Magic,
+        FactionType.Ids.Place => Place,
         _ => throw new ArgumentOutOfRangeException(nameof(type), type.Id, null),
     };
 }
@@ -61,23 +61,23 @@ public sealed record PerBiome<T>(
 {
     public T this[Biome biome] => biome.Id switch
     {
-        "iceAndSnow" => IceAndSnow,
-        "tundra" => Tundra,
-        "coldSteppe" => ColdSteppe,
-        "borealForest" => BorealForest,
-        "coldDesert" => ColdDesert,
-        "temperateGrassland" => TemperateGrassland,
-        "woodlandAndShrubland" => WoodlandAndShrubland,
-        "temperateMixedForest" => TemperateMixedForest,
-        "temperateBroadleafForest" => TemperateBroadleafForest,
-        "temperateRainForest" => TemperateRainForest,
-        "hotDesert" => HotDesert,
-        "thornScrub" => ThornScrub,
-        "savanna" => Savanna,
-        "tropicalDryForest" => TropicalDryForest,
-        "tropicalRainForest" => TropicalRainForest,
-        "mangrove" => Mangrove,
-        "volcano" => Volcano,
+        Biome.Ids.IceAndSnow => IceAndSnow,
+        Biome.Ids.Tundra => Tundra,
+        Biome.Ids.ColdSteppe => ColdSteppe,
+        Biome.Ids.BorealForest => BorealForest,
+        Biome.Ids.ColdDesert => ColdDesert,
+        Biome.Ids.TemperateGrassland => TemperateGrassland,
+        Biome.Ids.WoodlandAndShrubland => WoodlandAndShrubland,
+        Biome.Ids.TemperateMixedForest => TemperateMixedForest,
+        Biome.Ids.TemperateBroadleafForest => TemperateBroadleafForest,
+        Biome.Ids.TemperateRainForest => TemperateRainForest,
+        Biome.Ids.HotDesert => HotDesert,
+        Biome.Ids.ThornScrub => ThornScrub,
+        Biome.Ids.Savanna => Savanna,
+        Biome.Ids.TropicalDryForest => TropicalDryForest,
+        Biome.Ids.TropicalRainForest => TropicalRainForest,
+        Biome.Ids.Mangrove => Mangrove,
+        Biome.Ids.Volcano => Volcano,
         _ => throw new ArgumentOutOfRangeException(nameof(biome), biome.Id, null),
     };
 }

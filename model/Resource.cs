@@ -60,8 +60,39 @@ public sealed record Resource(
         ArcaneMaterials,
     ];
 
+    public static class Ids
+    {
+        public const string Grain = "grain";
+        public const string Produce = "produce";
+        public const string Orchard = "orchard";
+        public const string Livestock = "livestock";
+        public const string Fish = "fish";
+        public const string WildFoodAndGame = "wildFoodAndGame";
+        public const string Timber = "timber";
+        public const string Stone = "stone";
+        public const string Clay = "clay";
+        public const string Crystal = "crystal";
+        public const string Fibre = "fibre";
+        public const string Fuel = "fuel";
+        public const string Salt = "salt";
+        public const string IronOre = "ironOre";
+        public const string CopperOre = "copperOre";
+        public const string Tin = "tin";
+        public const string SilverAndLead = "silverAndLead";
+        public const string Gold = "gold";
+        public const string GemsAndPearls = "gemsAndPearls";
+        public const string Spices = "spices";
+        public const string StimulantsAndSugar = "stimulantsAndSugar";
+        public const string FursAndIvory = "fursAndIvory";
+        public const string Dyes = "dyes";
+        public const string HorsesAndPackAnimals = "horsesAndPackAnimals";
+        public const string Reagents = "reagents";
+        public const string Herbs = "herbs";
+        public const string ArcaneMaterials = "arcaneMaterials";
+    }
+
     public static Resource Grain => new(
-        "grain", "Grain",
+        Ids.Grain, "Grain",
         Group: ResourceGroup.Food,
         Abbreviation: "Grn",
         Variants:
@@ -115,7 +146,7 @@ public sealed record Resource(
         Description: "The cereals a land is sown with: fields of standing corn that turn from green to gold, cut with sickle and scythe and threshed on the barn floor. The bread, the porridge and the ale of most people.",
         Lore: "Every calendar is a grain calendar, and every tax began as a share of the threshing floor. A people is known by its bread: the Catfolk, who cannot eat grain, are trusted to guard it.");
     public static Resource Produce => new(
-        "produce", "Produce",
+        Ids.Produce, "Produce",
         Group: ResourceGroup.Food,
         Abbreviation: "Prd",
         Variants:
@@ -178,7 +209,7 @@ public sealed record Resource(
         Description: "The food of garden and field that is not grain: roots, tubers, beans, peas and greens, grown in plots near the house and carried to market in baskets.",
         Lore: "What kept the poor alive when the grain failed. Halflings came through the Ashen Years on their cellars of roots and beans, and shared them.");
     public static Resource Orchard => new(
-        "orchard", "Orchard",
+        Ids.Orchard, "Orchard",
         Group: ResourceGroup.Food,
         Abbreviation: "Och",
         Variants:
@@ -274,7 +305,7 @@ public sealed record Resource(
         Description: "Trees, vines and oil plants that stand for years: orchards, vineyards, groves and nut woods, grown for fruit, nuts, oil and wine and sold more than eaten at home.",
         Lore: "A tree planted is a claim on the land for a lifetime. Armies cut orchards down to punish a people for a generation, and every law calls it a crime.");
     public static Resource Livestock => new(
-        "livestock", "Livestock",
+        Ids.Livestock, "Livestock",
         Group: ResourceGroup.Food,
         Abbreviation: "LvS",
         Variants:
@@ -310,7 +341,7 @@ public sealed record Resource(
         Description: "The animals kept for meat, milk, wool and hides: herds and flocks on pasture, moor and stubble, with their herders and dogs.",
         Lore: "Wealth that walks: the oldest word for money is the word for cattle. Herders and farmers have been at law over trampled corn since the Dawn.");
     public static Resource Fish => new(
-        "fish", "Fish",
+        Ids.Fish, "Fish",
         Group: ResourceGroup.Food,
         Abbreviation: "Fsh",
         Variants:
@@ -355,7 +386,7 @@ public sealed record Resource(
         Description: "The catch of sea, river and lake: fish and shellfish taken with net, line, trap and spear, and eaten fresh, salted, smoked or dried.",
         Lore: "The food of fast days and of the poor of every coast. A catch spoils in a day, so the salter grows rich on the fisher's luck.");
     public static Resource WildFoodAndGame => new(
-        "wildFoodAndGame", "Wild food & game",
+        Ids.WildFoodAndGame, "Wild food & game",
         Group: ResourceGroup.Food,
         Abbreviation: "WFG",
         Variants:
@@ -421,7 +452,7 @@ public sealed record Resource(
         Description: "What the wild land gives without sowing: game, wildfowl, berries, nuts, mushrooms and herbs, taken by hunters and foragers.",
         Lore: "Free to all in the old law, and the lord's in the new. The forest feeds a village in a bad year, and hangs a man for it in a good one.");
     public static Resource Timber => new(
-        "timber", "Timber",
+        Ids.Timber, "Timber",
         Group: ResourceGroup.Materials,
         Abbreviation: "Tmb",
         Variants:
@@ -514,7 +545,7 @@ public sealed record Resource(
         Description: "Wood for building, ships, tools and fuel: standing forest and the logs taken from it, felled with the axe and hauled by ox and river.",
         Lore: "The Old Realms cut forests for fleets and furnaces, and the Elves have not forgiven it. Every people has a law on which tree may fall, and breaks it for a ship.");
     public static Resource Stone => new(
-        "stone", "Stone",
+        Ids.Stone, "Stone",
         Group: ResourceGroup.Materials,
         Abbreviation: "Stn",
         Variants:
@@ -568,7 +599,7 @@ public sealed record Resource(
         Description: "Stone to build and carve with, broken from quarries and cliffs or gathered from the fields: grey, white, red or black, by the rock under the land.",
         Lore: "Wood is for the living and stone for the gods, the dead and the lord. A city is the colour of its nearest quarry.");
     public static Resource Clay => new(
-        "clay", "Clay",
+        Ids.Clay, "Clay",
         Group: ResourceGroup.Materials,
         Abbreviation: "Cly",
         Variants:
@@ -592,7 +623,7 @@ public sealed record Resource(
         Description: "Earth that can be shaped: clay for pots, bricks and tiles, and loam for the walls of houses, dug from pits on low ground.",
         Lore: "The first people were made of it, in most tellings. A potter's shards outlast the kingdom that used the pots.");
     public static Resource Crystal => new(
-        "crystal", "Crystal",
+        Ids.Crystal, "Crystal",
         Group: ResourceGroup.Materials,
         Abbreviation: "Crl",
         Variants:
@@ -607,7 +638,7 @@ public sealed record Resource(
         Description: "The clear stuff of glass and lenses: rock crystal from the mountains and pure white sand from shores and rivers.",
         Lore: "Clear things hold light, and what holds light may hold more. Mages, glassmakers and Gnomes pay for the same sand and the same stones.");
     public static Resource Fibre => new(
-        "fibre", "Fibre",
+        Ids.Fibre, "Fibre",
         Group: ResourceGroup.Materials,
         Abbreviation: "Fbr",
         Variants:
@@ -655,7 +686,7 @@ public sealed record Resource(
         Description: "Plants and threads that are spun and twisted: fibre for cloth, rope, sacks and nets, grown in fields or gathered wild.",
         Lore: "A people is clothed in what grows near it, and the rich in what does not. The spindle is in every woman's hand from the Dawn onward.");
     public static Resource Fuel => new(
-        "fuel", "Fuel",
+        Ids.Fuel, "Fuel",
         Group: ResourceGroup.Fuel,
         Abbreviation: "Ful",
         Variants:
@@ -688,7 +719,7 @@ public sealed record Resource(
         Description: "What is burnt for heat and for work: wood, charcoal, peat, dung and coal, stacked at every door and forge.",
         Lore: "A town is as large as the wood within a day's carting. Smelters, salters and glassmakers eat forests, and move on when they are gone.");
     public static Resource Salt => new(
-        "salt", "Salt",
+        Ids.Salt, "Salt",
         Group: ResourceGroup.Materials,
         Abbreviation: "Sal",
         Variants:
@@ -712,7 +743,7 @@ public sealed record Resource(
         Description: "The one thing every house must buy: white salt from sea pans, desert lakes, mines and brine springs, traded in blocks and sacks.",
         Lore: "Oaths are sworn on it, wages were paid in it, and rulers tax it because no one can do without. The Brinefolk hold the great flats in trust and weep the stuff themselves.");
     public static Resource IronOre => new(
-        "ironOre", "Iron ore",
+        Ids.IronOre, "Iron ore",
         Group: ResourceGroup.Metals,
         Abbreviation: "IrO",
         Variants:
@@ -736,7 +767,7 @@ public sealed record Resource(
         Description: "The red, brown and black stone that iron is smelted from, dug from bogs, pits and mountain veins.",
         Lore: "The Sunlanders smelted it first. Iron is the metal of the plough and the sword, and things of the old magic are said not to bear its touch.");
     public static Resource CopperOre => new(
-        "copperOre", "Copper ore",
+        Ids.CopperOre, "Copper ore",
         Group: ResourceGroup.Metals,
         Abbreviation: "CpO",
         Variants:
@@ -760,7 +791,7 @@ public sealed record Resource(
         Description: "Green-stained rock and brassy ore that copper is smelted from, for bronze, brass, pots and coin.",
         Lore: "The metal of the Dawn, before iron. Bronze still makes the bells, the statues and the cauldrons, and the Dwarves count a hold's age by its copper workings.");
     public static Resource Tin => new(
-        "tin", "Tin",
+        Ids.Tin, "Tin",
         Group: ResourceGroup.Metals,
         Abbreviation: "Tin",
         Variants:
@@ -775,7 +806,7 @@ public sealed record Resource(
         Description: "The rare, heavy, dark stone that white tin is smelted from: the metal that makes copper into bronze, and pewter for the table.",
         Lore: "A little tin makes copper into bronze, and it lies in few places. The Old Realms sent fleets to the edge of the world for it.");
     public static Resource SilverAndLead => new(
-        "silverAndLead", "Silver & lead",
+        Ids.SilverAndLead, "Silver & lead",
         Group: ResourceGroup.Metals,
         Abbreviation: "SiL",
         Variants:
@@ -796,7 +827,7 @@ public sealed record Resource(
         Description: "The grey ores of silver and lead, which lie together: silver for coin and plate, lead for roofs, pipes and windows.",
         Lore: "Silver is the coin of every market and the first thing a ruler debases. A silver strike makes a town in a year, and a ghost town in thirty.");
     public static Resource Gold => new(
-        "gold", "Gold",
+        Ids.Gold, "Gold",
         Group: ResourceGroup.Metals,
         Abbreviation: "Gld",
         Variants:
@@ -817,7 +848,7 @@ public sealed record Resource(
         Description: "The yellow metal that does not tarnish, found in white quartz veins and in river sand. Worth more than anything else that is dug.",
         Lore: "It buys kings, and cannot be eaten. The Sunlanders are rich in it, the Saltroad folk carry it, and the Dwarves write down where every ounce went.");
     public static Resource GemsAndPearls => new(
-        "gemsAndPearls", "Gems & pearls",
+        Ids.GemsAndPearls, "Gems & pearls",
         Group: ResourceGroup.Luxuries,
         Abbreviation: "GmP",
         Variants:
@@ -871,7 +902,7 @@ public sealed record Resource(
         Description: "Precious stones and the treasures of the sea: gems dug from rock and gravel, pearls and coral brought up by divers. Small, bright and worth a life.",
         Lore: "A fortune that fits in the mouth. Each stone has a virtue in the books, and a history of the hands it was cut from.");
     public static Resource Spices => new(
-        "spices", "Spices",
+        Ids.Spices, "Spices",
         Group: ResourceGroup.Luxuries,
         Abbreviation: "Spc",
         Variants:
@@ -922,7 +953,7 @@ public sealed record Resource(
         Description: "Scented and burning things from hot, far lands: seeds, barks, buds and gums, dried, carried across the world and sold by the ounce.",
         Lore: "The lightest cargo and the dearest. Those who grow them and those who eat them have never met, and the merchants in between mean to keep it so.");
     public static Resource StimulantsAndSugar => new(
-        "stimulantsAndSugar", "Stimulants & sugar",
+        Ids.StimulantsAndSugar, "Stimulants & sugar",
         Group: ResourceGroup.Luxuries,
         Abbreviation: "StS",
         Variants:
@@ -961,7 +992,7 @@ public sealed record Resource(
         Description: "Sweet things and things that wake, calm or cheer: sugar, honey, and the leaves, beans and nuts that are brewed, chewed and smoked.",
         Lore: "Small comforts that a people will not give up once it has them. Rulers have learnt that they can be taxed harder than bread.");
     public static Resource FursAndIvory => new(
-        "fursAndIvory", "Furs & ivory",
+        Ids.FursAndIvory, "Furs & ivory",
         Group: ResourceGroup.Luxuries,
         Abbreviation: "FrI",
         Variants:
@@ -1015,7 +1046,7 @@ public sealed record Resource(
         Description: "The costly spoils of wild beasts: fine winter furs, ivory tusks, plumes and musk, brought from forest, ice and savanna by trappers and hunters.",
         Lore: "The law says who may wear which fur, and the forest is emptied to keep the law supplied. Northern peoples pay their tribute in pelts.");
     public static Resource Dyes => new(
-        "dyes", "Dyes",
+        Ids.Dyes, "Dyes",
         Group: ResourceGroup.Luxuries,
         Abbreviation: "Dye",
         Variants:
@@ -1063,7 +1094,7 @@ public sealed record Resource(
         Description: "The plants, insects and shells that colour cloth: blue, red, yellow and purple, steeped in vats that stain the dyer's arms.",
         Lore: "Colour is rank: the law keeps purple for the ruler and scarlet for the great. A dye town guards its vats as a mint guards its dies.");
     public static Resource HorsesAndPackAnimals => new(
-        "horsesAndPackAnimals", "Horses & pack animals",
+        Ids.HorsesAndPackAnimals, "Horses & pack animals",
         Group: ResourceGroup.Animals,
         Abbreviation: "HrP",
         Variants:
@@ -1096,7 +1127,7 @@ public sealed record Resource(
         Description: "The animals that carry and pull: horses, donkeys, camels and stranger beasts, with saddle, pack and harness. They are what moves an army and a caravan.",
         Lore: "A people's reach is the reach of its beasts. The Grass riders have the horse, the Saltroad folk the camel, and the Rainkeepers the elephant, and each despises walking.");
     public static Resource Reagents => new(
-        "reagents", "Reagents",
+        Ids.Reagents, "Reagents",
         Group: ResourceGroup.Materials,
         Abbreviation: "Rgt",
         Variants:
@@ -1126,7 +1157,7 @@ public sealed record Resource(
         Description: "The salts, metals and earths of the dyer, the tanner, the glassmaker and the alchemist: scraped from volcanoes, caves and dry lake beds.",
         Lore: "The dull stuffs that every craft rests on. Alum has caused more wars than gold, and the alchemists get the blame for the smell.");
     public static Resource Herbs => new(
-        "herbs", "Herbs",
+        Ids.Herbs, "Herbs",
         Group: ResourceGroup.Materials,
         Abbreviation: "Hrb",
         Variants:
@@ -1222,7 +1253,7 @@ public sealed record Resource(
         Description: "The plants of the healer, the brewer and the alchemist, not of the kitchen: roots, leaves, barks and flowers, gathered wild and dried in bunches.",
         Lore: "Every plant is a medicine or a poison, and the dose decides. The village healer and the Bitterblood apothecary know the same herbs by different names.");
     public static Resource ArcaneMaterials => new(
-        "arcaneMaterials", "Arcane materials",
+        Ids.ArcaneMaterials, "Arcane materials",
         Group: ResourceGroup.Luxuries,
         Abbreviation: "ArM",
         Variants:

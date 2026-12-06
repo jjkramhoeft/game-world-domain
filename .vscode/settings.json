@@ -1,0 +1,7 @@
+{
+  "dotnet.defaultSolution": "game-world-domain.slnx",
+  "files.exclude": {
+    "**/bin": true,
+    "**/obj": true
+  }
+}
